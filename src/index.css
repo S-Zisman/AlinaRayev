@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #1B3A5C;
+  --sand: #C4A882;
+  --sage: #7A9E7E;
+  --ivory: #F5EFE7;
+  --ivoryDark: #E8DED1;
+  --ivoryDeep: #D4C4B0;
+  --chocolate: #3E2723;
+  --textMid: #6B5744;
+  --textLight: #9A8E84;
+}
+
+/* Переход между шагами */
+.step-enter {
+  opacity: 0;
+  transform: translateY(12px);
+}
+.step-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Выбор варианта */
+.option-selected {
+  transform: translateX(4px);
+  transition: transform 0.15s ease;
+}
+
+/* Карточки результата - каскадное появление */
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+.card-1 { animation-delay: 0.1s }
+.card-2 { animation-delay: 0.25s }
+.card-3 { animation-delay: 0.4s }
